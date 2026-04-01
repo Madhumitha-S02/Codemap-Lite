@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0f172a;        /* background */
+  --card: #1e293b;      /* cards */
+  --accent: #2563eb;    /* primary */
+  --accent-hover: #1d4ed8;
+  --text: #e2e8f0;
+  --border: #334155;
+}
+/* ☀️ LIGHT THEME */
+.light {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --border: #e2e8f0;
+
+  --accent: #2563eb;
+  --accent-hover: #1e40af;   /* slightly deeper blue */
+
+  --success: #10b981;
+  --success-hover: #047857;  /* darker green hover */
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+}
+/* 🔵 Generate Button */
+.btn-primary {
+  background-color: #2563eb;   /* always blue */
+  color: white;
+}
+.btn-primary:hover {
+  background-color: #1d4ed8;   /* darker blue */
+}
+
+/* 🟢 Download Button */
+.btn-success {
+  background-color: #10b981;   /* always green */
+  color: white;
+}
+.btn-success:hover {
+  background-color: #059669;   /* darker green */
+}
